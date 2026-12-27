@@ -238,9 +238,9 @@ Package restore is automatic on build.
 
 ## Related Examples
 
-- [WPF Delaunay 2D Contour — Example 147](https://github.com/GigasoftInc/wpf-chart-delaunay-triangulation-contour-proessentials)
-- [WPF 3D Delaunay Heightmap — Example 414](https://github.com/GigasoftInc/wpf-3d-delaunay-heightmap-point-cloud-proessentials)
-- [WPF Heatmap Spectrogram — Example 139](https://github.com/GigasoftInc/wpf-chart-heatmap-spectrogram-proessentials)
+- [WPF Delaunay 2D Contour — Example 147](https://github.com/GigasoftInc/wpf-chart-delaunay-triangulation-2d-contour-proessentials)
+- [WPF 3D Delaunay Heightmap — Example 414](https://github.com/GigasoftInc/wpf-chart-3d-delaunay-triangulation-surface-heightmap-proessentials)
+- [WPF Heatmap Spectrogram — Example 139](https://github.com/GigasoftInc/wpf-heatmap-2d-contour-spectrogram-frequency-proessentials)
 - [WPF Quickstart — Simple Scientific Graph](https://github.com/GigasoftInc/wpf-chart-quickstart-proessentials)
 - [All Examples — GigasoftInc on GitHub](https://github.com/GigasoftInc)
 - [Full Evaluation Download](https://gigasoft.com/net-chart-component-wpf-winforms-download)
